@@ -352,11 +352,21 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 </div>
 <div>
 
-**我怎麼做的**
-- 把 PRD 的價格表、說明文字、CTA 連結寫成一份 Spec
-- 由 Claude Code 透過 MCP 寫入，**沒有用 Figma 的 agent**
-- PRD 沒寫的規則（平均價、折扣徽章），在 Spec 裡標「推算，待 PM 確認」
-- 經銷商聯絡資訊刻意不放
+**我怎麼做的**：Claude Code 讀 PRD，透過 MCP 寫入（**沒有用 Figma 的 agent**）
+
+```md
+## 價格表（NT$，總價）
+| 同時使用人數 | 帳號組數 | 六選二 | 六選四 | 全領域 |
+| 90 | 9,000 | 97,200 | 184,680 | 262,440 |
+
+## 衍生欄位（PRD 未直接寫明，依總價推算，待 PM 確認）
+
+## CTA
+- 連結：Hahow for Campus｜校園試閱申請表
+- 不要再連到站內的 /request_demo
+```
+
+<div class="text-xs text-gray-400">Spec 節錄（省略 30、60 人兩列）。經銷商聯絡資訊刻意不放。</div>
 
 </div>
 </div>
@@ -561,7 +571,9 @@ export const CONSULTATION_FORM_URL =
 - subagent 讀設計稿 + Spec → 寫出程式碼
 - Claude Code 上傳程式碼 → Code layer
 
-<div class="mt-6 text-sm text-gray-400">
+<div class="mt-4 text-sm">產出見：Spec（第 13 頁）、spike 對照（第 14–15 頁）、Code layer 與擷取（第 20–22 頁）</div>
+
+<div class="mt-4 text-sm text-gray-400">
   官方這次新增 <code>html_to_figma</code>、<code>generate_image</code>，以及讀寫 Spec 的能力
 </div>
 
@@ -759,7 +771,7 @@ layout: section
 |---|---|---|
 | Specs | open beta | 手寫不扣；**用 Figma agent 會扣** |
 | Guidelines | open beta | 用到有 guidelines 的 library，prompt 可能扣比較多 |
-| Code layers | open beta | 會扣；付費方案的免費期**只到 2026-11-04** |
+| Code layers | open beta | 會扣；付費方案的免費期**已於 2026-11-04 結束** |
 | Payload | available now | 會扣，而且比不用時多 |
 | MCP | available now | `generate_image` 會扣；寫入畫布 beta 期間免費，之後改用量計費 |
 | Code source | closed beta | 官方未說明 |
@@ -784,7 +796,7 @@ layout: section
 <!--
 先看官方文件怎麼說。
 
-Specs 手寫不扣 credits，用 Figma 的 agent 寫才扣。Guidelines 本身不扣，但用到有 guidelines 的 library 時，prompt 可能會扣得比較多。Code layers 會扣，付費方案的免費期只到 11 月 4 號，已經過了。Payload 會扣，而且比不用的時候多。MCP 的 generate_image 會扣，寫入畫布在 beta 期間免費，之後會改成用量計費。Code source 官方沒說。
+Specs 手寫不扣 credits，用 Figma 的 agent 寫才扣。Guidelines 本身不扣，但用到有 guidelines 的 library 時，prompt 可能會扣得比較多。Code layers 會扣，付費方案的免費期已經在 11 月 4 號結束。Payload 會扣，而且比不用的時候多。MCP 的 generate_image 會扣，寫入畫布在 beta 期間免費，之後會改成用量計費。Code source 官方沒說。
 
 所以有兩條路。Path A 是用 Figma 內建的 agent，推理在 Figma 那邊做，扣 Figma 的 AI credits。Path B 是用我們自己的 agent，例如 Claude Code，透過 MCP 操作 Figma：推理的成本由我們自己的訂閱支付，Figma 那端主要是 rate limit。
 
