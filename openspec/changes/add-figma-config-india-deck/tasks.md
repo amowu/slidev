@@ -38,13 +38,13 @@
 
 ## 6. 撰寫投影片與講者備忘稿（12/1–12/4）
 
-- [ ] 6.1 撰寫 Hook 段（接上 OpenSpec 分享的結論），並附上講者備忘稿。驗證：符合 spec「開場連結 OpenSpec 分享」的 scenario。
-- [ ] 6.2 撰寫 Map 段的七項總覽（三組、釋出狀態）。驗證：逐項對照官方頁面，7 項全部出現，Centralized DS 沒有獨立投影片。
-- [ ] 6.3 撰寫 Core 段：程式碼端與 Figma 端的對照圖（Mermaid）、Specs、Guidelines、Code source、MCP 各自的投影片，以及案例投影片（context 分散圖、價格不一致對照、spike 1 vs 2 對照）。每張都標上證據等級。驗證：符合 spec 的對照圖、四項核心功能、證據等級、案例、價格不一致、Spec 對照等 requirement 的 scenario。
-- [ ] 6.4 撰寫 Extension 段：Code layers 與 Payload，附上 spike 3 的證據或「概念」標示，備忘稿寫出對設計師的意義。驗證：符合 spec「講者備忘稿能獨立閱讀」的設計師 scenario。
-- [ ] 6.5 撰寫 Reality 段與 Takeaways 段：釋出狀態、credits、Code layers 免費期已於 11/4 結束，以及只靠已開放功能就能做的行動建議。驗證：Takeaways 的每一項都不需要 closed beta 或 preview 的權限。
+- [x] 6.1 撰寫 Hook 段（接上 OpenSpec 分享的結論），並附上講者備忘稿。驗證：符合 spec「開場連結 OpenSpec 分享」的 scenario。
+- [x] 6.2 撰寫 Map 段的七項總覽（三組、釋出狀態）。驗證：逐項對照官方頁面，7 項全部出現，Centralized DS 沒有獨立投影片。
+- [x] 6.3 撰寫 Core 段：程式碼端與 Figma 端的對照圖（Mermaid）、Specs、Guidelines、Code source、MCP 各自的投影片，以及案例投影片（context 分散圖、價格不一致對照、spike 1 vs 2 對照）。每張都標上證據等級。驗證：符合 spec 的對照圖、四項核心功能、證據等級、案例、價格不一致、Spec 對照等 requirement 的 scenario。
+- [x] 6.4 撰寫 Extension 段：Code layers 與 Payload，附上 spike 3 的證據或「概念」標示，備忘稿寫出對設計師的意義。驗證：符合 spec「講者備忘稿能獨立閱讀」的設計師 scenario。
+- [x] 6.5 撰寫 Reality 段與 Takeaways 段：釋出狀態、credits、Code layers 免費期已於 11/4 結束，以及只靠已開放功能就能做的行動建議。驗證：Takeaways 的每一項都不需要 closed beta 或 preview 的權限。
 - [ ] 6.6 確認設計稿在分享前是否已依 PRD 修正，並據此調整價格不一致那張投影片。驗證：內容符合 spec「呈現設計稿與 PRD 的價格不一致」兩個 scenario 的其中一個。
-- [ ] 6.7 逐張檢查講者備忘稿，確保不靠現場也能讀懂。驗證：每張投影片都有 `<!-- -->` 備忘稿。
+- [x] 6.7 逐張檢查講者備忘稿，確保不靠現場也能讀懂。驗證：每張投影片都有 `<!-- -->` 備忘稿。
 
 ## 7. 整合驗證與排練（12/5–12/6）
 

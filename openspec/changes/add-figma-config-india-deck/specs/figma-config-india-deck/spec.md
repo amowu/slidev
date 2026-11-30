@@ -25,11 +25,15 @@ Hook 段 SHALL 引用上一場 OpenSpec 分享的結論（AI 需要知道什麼�
 - **THEN** 不需要外部資料，就能理解 OpenSpec 想解決的問題，以及這場要延伸的方向
 
 ### Requirement: 七項發表的完整總覽
-Map 段 SHALL 在一張投影片上列出 Config India 2026 的全部 7 項發表，分成 Build on the canvas、Context for AI、Governance 三組，並標示各自的釋出狀態（available now、open beta、closed beta、preview）。
+Map 段 SHALL 在一張投影片上列出 Config India 2026 的全部 7 項發表，分成 Build on the canvas、Context for AI、Governance 三組，並標示各自的釋出狀態（available now、open beta、closed beta、preview）。官方頁面沒有分組，投影片 MUST 註明分組是講者整理的。
 
 #### Scenario: 總覽完整
 - **WHEN** 對照 Figma 官方的「What's new from Config India 2026」頁面
-- **THEN** 官方列出的 7 項全部出現，分組與釋出狀態都與官方一致
+- **THEN** 官方列出的 7 項全部出現，釋出狀態與官方一致，並註明查閱日期
+
+#### Scenario: 分組來源
+- **WHEN** 讀者看到三組的分類
+- **THEN** 投影片註明分組是講者為了主軸整理的，不是官方的分類
 
 #### Scenario: Centralized design systems 只出現在總覽
 - **WHEN** 檢查總覽之後的投影片

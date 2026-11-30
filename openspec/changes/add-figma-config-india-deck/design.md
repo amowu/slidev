@@ -133,7 +133,7 @@ spike 1 與 spike 2 使用：
 
 ### D8. 簡報資料夾與主題
 - 資料夾名稱是 `2026-12-07-Figma-Config-India/`，從 `_template/` 複製。
-- 主題沿用上一份的 `seriph`，跟 OpenSpec 分享保持一致的視覺風格，Hook 段的連結感也更強。
+- 主題原本計畫沿用上一份的 `seriph`，實作時講者改為 `default`（2026-11-30）。
 
 ### D9. Guidelines 由 Claude 從既有的 context 起草，暫不套用到 Figma
 - **做法**：
