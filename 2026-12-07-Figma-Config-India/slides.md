@@ -1,5 +1,5 @@
 ---
-theme: seriph
+theme: default
 title: Figma 也在做 spec-driven
 info: Figma Config India 2026：設計端如何把 context 交給 AI
 class: text-center
