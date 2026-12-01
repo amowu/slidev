@@ -64,9 +64,9 @@ Figma Config India 2026 分享
 layout: section
 ---
 
-# 1 · Hook
+# 1 · AI 對設計還是用猜的
 
-AI 對設計還是用猜的 · 2 min
+Hook · 2 min
 
 <!--
 先從上一場的結論開始。
@@ -127,9 +127,9 @@ Config India 這次發表的東西，有一半就是在處理這件事：怎麼�
 layout: section
 ---
 
-# 2 · Map
+# 2 · Config India 的 7 項發表
 
-Config India 的 7 項發表 · 3 min
+Map · 3 min
 
 <!--
 先用一張表看完全部 7 項。
@@ -141,7 +141,7 @@ Config India 的 7 項發表 · 3 min
 
 <div class="text-sm">
 
-| 分組（講者整理） | 功能 | 狀態 | 一句話 |
+| 分組（非官方） | 功能 | 狀態 | 一句話 |
 |---|---|---|---|
 | **Build on the canvas** | Code layers | open beta | 在畫布上放一個真的在跑的程式碼原型 |
 | | Payload in Figma | available now | 給 Make 與 Code layers 的開源後端（資料庫、登入、CMS） |
@@ -173,9 +173,9 @@ Config India 的 7 項發表 · 3 min
 layout: section
 ---
 
-# 3 · Core
+# 3 · Specs、Guidelines、Code source、MCP
 
-Specs、Guidelines、Code source、MCP · 10 min
+Core · 10 min
 
 <!--
 接下來是重點。先看一張對照圖。
@@ -185,23 +185,27 @@ Specs、Guidelines、Code source、MCP · 10 min
 
 # 程式碼端 ↔ Figma 端
 
-```mermaid {scale: 0.85}
-flowchart LR
-  subgraph code["程式碼端（我們已經有的）"]
-    A["openspec/specs/<br/>行為規格"]
-    B["DESIGN.md<br/>設計系統規則"]
-    C["src/components<br/>真正的元件"]
-  end
-  subgraph figma["Figma 端（Config India 2026）"]
-    D["Figma Specs"]
-    E["Guidelines"]
-    F["Code source"]
-  end
-  A <--> D
-  B <--> E
-  C <--> F
-  code <-. "MCP：兩端的橋" .-> figma
-```
+<div class="grid grid-cols-[1fr_auto_1fr] gap-x-6 gap-y-4 items-center mt-6 text-lg">
+  <div class="text-sm font-bold text-sky-500">程式碼端（我們已經有的）</div>
+  <div></div>
+  <div class="text-sm font-bold text-fuchsia-500">Figma 端（Config India 2026）</div>
+
+  <div class="border-l-4 border-sky-500 bg-sky-500/10 rounded-lg px-4 py-2"><code>openspec/specs/</code><div class="text-sm opacity-70">行為規格</div></div>
+  <div class="text-2xl text-violet-400">⟷</div>
+  <div class="border-l-4 border-fuchsia-500 bg-fuchsia-500/10 rounded-lg px-4 py-2 font-bold">Figma Specs</div>
+
+  <div class="border-l-4 border-sky-500 bg-sky-500/10 rounded-lg px-4 py-2"><code>DESIGN.md</code><div class="text-sm opacity-70">設計系統規則</div></div>
+  <div class="text-2xl text-violet-400">⟷</div>
+  <div class="border-l-4 border-fuchsia-500 bg-fuchsia-500/10 rounded-lg px-4 py-2 font-bold">Guidelines</div>
+
+  <div class="border-l-4 border-sky-500 bg-sky-500/10 rounded-lg px-4 py-2"><code>src/components</code><div class="text-sm opacity-70">真正的元件</div></div>
+  <div class="text-2xl text-violet-400">⟷</div>
+  <div class="border-l-4 border-fuchsia-500 bg-fuchsia-500/10 rounded-lg px-4 py-2 font-bold">Code source</div>
+</div>
+
+<div class="mt-6 border-2 border-dashed border-violet-400 rounded-lg py-2 text-center bg-gradient-to-r from-sky-500/15 to-fuchsia-500/15">
+  🌉 <b>MCP</b><br/>兩端的橋 — agent 兩邊都讀得到、也寫得進去
+</div>
 
 <!--
 這張圖是今天的核心。
@@ -247,38 +251,81 @@ flowchart LR
 
 # 需求散在五個地方
 
-<div class="grid grid-cols-5 gap-3 mt-8 text-sm">
-  <div class="rounded-lg p-4 bg-emerald-50 dark:bg-emerald-900/30">
-    <div class="font-bold text-base">Figma frames</div>
-    <div class="mt-2">長相、預設 tab 的價格</div>
-    <div class="mt-3 text-red-500">示意區的價格有錯</div>
+<div class="flex flex-col items-center mt-4">
+  <div class="rounded-lg px-5 py-2 border-2 border-violet-400 bg-violet-500/10 font-bold">🤖 AI / 工程師</div>
+</div>
+
+<div class="grid grid-cols-5 text-xs items-center h-7">
+  <div class="col-span-2 text-right pr-3 font-bold text-emerald-600 dark:text-emerald-300">讀得到（Figma MCP）</div>
+  <div class="h-full w-0 mx-auto border-l-2 border-gray-400"></div>
+  <div class="col-span-2 pl-3 font-bold text-gray-400">看不到</div>
+</div>
+
+<div class="grid grid-cols-5">
+  <div class="relative h-7">
+    <div class="absolute top-0 left-1/2 right-0 border-t-2 border-emerald-500"></div>
+    <div class="absolute top-0 bottom-2 left-1/2 border-l-2 border-emerald-500"></div>
+    <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 text-xs leading-none text-emerald-500">▼</div>
   </div>
-  <div class="rounded-lg p-4 bg-emerald-50 dark:bg-emerald-900/30">
-    <div class="font-bold text-base">畫布註記</div>
-    <div class="mt-2">「預設 tab 選在 30」</div>
-    <div class="mt-2">「點擊另開連結到表單」</div>
+  <div class="relative h-7">
+    <div class="absolute top-0 left-0 right-0 border-t-2 border-emerald-500"></div>
+    <div class="absolute top-0 bottom-2 left-1/2 border-l-2 border-emerald-500"></div>
+    <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 text-xs leading-none text-emerald-500">▼</div>
   </div>
-  <div class="rounded-lg p-4 bg-gray-100 dark:bg-gray-800">
-    <div class="font-bold text-base">Notion PRD</div>
-    <div class="mt-2">完整價格表</div>
-    <div class="mt-2">CTA 要連到哪個表單</div>
+  <div class="relative h-7">
+    <div class="absolute top-0 left-0 right-0 border-t-2 border-gray-400 border-dashed"></div>
+    <div class="absolute top-0 bottom-2 left-1/2 border-l-2 border-gray-400 border-dashed"></div>
+    <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 text-xs leading-none text-gray-400">▼</div>
   </div>
-  <div class="rounded-lg p-4 bg-gray-100 dark:bg-gray-800">
-    <div class="font-bold text-base">Google Sheet</div>
-    <div class="mt-2">其他區塊的「查看所有課程」連結</div>
+  <div class="relative h-7">
+    <div class="absolute top-0 left-0 right-0 border-t-2 border-gray-400 border-dashed"></div>
+    <div class="absolute top-0 bottom-2 left-1/2 border-l-2 border-gray-400 border-dashed"></div>
+    <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 text-xs leading-none text-gray-400">▼</div>
   </div>
-  <div class="rounded-lg p-4 bg-gray-100 dark:bg-gray-800">
-    <div class="font-bold text-base">Google Drive</div>
-    <div class="mt-2">課程封面、合作夥伴 logo</div>
+  <div class="relative h-7">
+    <div class="absolute top-0 left-0 right-1/2 border-t-2 border-gray-400 border-dashed"></div>
+    <div class="absolute top-0 bottom-2 left-1/2 border-l-2 border-gray-400 border-dashed"></div>
+    <div class="absolute -bottom-1 left-1/2 -translate-x-1/2 text-xs leading-none text-gray-400">▼</div>
   </div>
 </div>
 
-<div class="grid grid-cols-5 gap-3 mt-2 text-xs text-center">
-  <div class="col-span-2 text-emerald-700 dark:text-emerald-300">↑ AI 透過 Figma MCP 讀得到</div>
-  <div class="col-span-3 text-gray-400">↑ AI 讀不到</div>
+<div class="grid grid-cols-5 mt-1 text-sm">
+  <div class="px-1.5">
+    <div class="h-full rounded-lg p-3 bg-emerald-50 dark:bg-emerald-900/30 ring-1 ring-emerald-500/40">
+      <div class="font-bold text-base">Figma frames</div>
+      <div class="mt-2">長相、預設 tab 的價格</div>
+      <div class="mt-3 text-red-500">示意區的價格有錯</div>
+    </div>
+  </div>
+  <div class="px-1.5">
+    <div class="h-full rounded-lg p-3 bg-emerald-50 dark:bg-emerald-900/30 ring-1 ring-emerald-500/40">
+      <div class="font-bold text-base">畫布註記</div>
+      <div class="mt-2">「預設 tab 選在 30」</div>
+      <div class="mt-2">「點擊另開連結到表單」</div>
+    </div>
+  </div>
+  <div class="px-1.5">
+    <div class="h-full rounded-lg p-3 bg-gray-100 dark:bg-gray-800 opacity-80">
+      <div class="font-bold text-base">Notion PRD</div>
+      <div class="mt-2">完整價格表</div>
+      <div class="mt-2">CTA 要連到哪個表單</div>
+    </div>
+  </div>
+  <div class="px-1.5">
+    <div class="h-full rounded-lg p-3 bg-gray-100 dark:bg-gray-800 opacity-80">
+      <div class="font-bold text-base">Google Sheet</div>
+      <div class="mt-2">其他區塊的「查看所有課程」連結</div>
+    </div>
+  </div>
+  <div class="px-1.5">
+    <div class="h-full rounded-lg p-3 bg-gray-100 dark:bg-gray-800 opacity-80">
+      <div class="font-bold text-base">Google Drive</div>
+      <div class="mt-2">課程封面、合作夥伴 logo</div>
+    </div>
+  </div>
 </div>
 
-<div class="mt-8 text-gray-400">
+<div class="mt-6 text-gray-400">
   價格表和 CTA 連結只在 PRD 裡。畫布註記寫了「連到表單」，但沒寫是哪一份。
 </div>
 
@@ -296,8 +343,7 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 
 # 設計稿和 PRD 不一致
 
-<div class="grid grid-cols-5 gap-6 mt-2">
-<div class="col-span-3 text-sm">
+<div class="mt-6 text-lg">
 
 | 人數 | PRD（正確） | 設計稿示意區 |
 |---|---|---|
@@ -305,20 +351,12 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 | 60 | 68,400 / 129,960 / 184,680 | 68,400 / 129,960 / 184,680 |
 | 90 | 97,200 / 184,680 / 262,440 | <span class="text-red-500">68,400 / 129,960 / 184,680</span> |
 
-<div class="text-xs text-gray-400 -mt-2 mb-2">三個數字依序是六選二／六選四／全領域的總價（NT$）</div>
+<div class="text-sm text-gray-400 -mt-2 mb-6">三個數字依序是六選二／六選四／全領域的總價（NT$）</div>
 
 - 整頁 mockup 只畫了預設的 **30 人** tab，價格正確
 - 60、90 人 tab **只畫在示意區**，而且三個 tab 都填了 60 人那一列
 - 90 人的正確價格，**整份設計稿沒有任何一處**
 
-</div>
-<div class="col-span-2">
-
-![示意區的 90 人 tab](./assets/case-spec-panel-tab90.png)
-
-<div class="text-xs text-gray-400 mt-2">設計稿擷取於 2026-11-27</div>
-
-</div>
 </div>
 
 <!--
@@ -329,15 +367,13 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 所以 30 人在示意區是錯的，90 人在整份設計稿裡根本沒有正確的數字，只存在 PRD。
 
 我想強調：這不是要檢討設計師。非預設的狀態只畫在示意區、示意區又剛好填錯，這是交接流程的缺口：設計稿不是設計來當資料來源的，但 AI 和工程師都把它當資料來源在讀。
-
-截圖是 11/27 擷取的。
 -->
 
 ---
 
 # Specs <span class="evidence evidence-tested">實測</span>
 
-<div class="grid grid-cols-2 gap-8 mt-4">
+<div class="grid grid-cols-2 gap-12 mt-8 text-lg">
 <div>
 
 **是什麼**
@@ -345,28 +381,12 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 - 標題、表格、清單、程式碼、嵌入 Figma frame
 - 可以獨立成檔，也可以嵌在設計稿或 FigJam 裡
 
-**對前端工程師**
-- 等於 Figma 版的 `openspec/specs/`
-- AI 透過 MCP 讀得到，和設計稿放在一起
-
 </div>
 <div>
 
-**我怎麼做的**：Claude Code 讀 PRD，透過 MCP 寫入（**沒有用 Figma 的 agent**）
-
-```md
-## 價格表（NT$，總價）
-| 同時使用人數 | 帳號組數 | 六選二 | 六選四 | 全領域 |
-| 90 | 9,000 | 97,200 | 184,680 | 262,440 |
-
-## 衍生欄位（PRD 未直接寫明，依總價推算，待 PM 確認）
-
-## CTA
-- 連結：Hahow for Campus｜校園試閱申請表
-- 不要再連到站內的 /request_demo
-```
-
-<div class="text-xs text-gray-400">Spec 節錄（省略 30、60 人兩列）。經銷商聯絡資訊刻意不放。</div>
+**對前端工程師**
+- 等於 Figma 版的 `openspec/specs/`
+- AI 透過 MCP 讀得到，和設計稿放在一起
 
 </div>
 </div>
@@ -377,7 +397,21 @@ AI 透過 MCP 讀設計稿時，看得到前兩個，看不到後三個。
 它是 Figma 畫布上的文件編輯器，可以寫標題、表格、清單、程式碼，也可以嵌入 Figma 的 frame。可以獨立成一個檔案，也可以嵌在設計稿裡。目前是 open beta，Starter 方案就能用。
 
 對前端工程師來說，它就是 Figma 版的 openspec/specs：寫需求的地方，而且就放在設計稿旁邊，AI 讀設計稿時順便就讀得到。
+-->
 
+---
+
+# Specs：我怎麼做的 <span class="evidence evidence-tested">實測</span>
+
+Claude Code 讀 PRD，透過 MCP 寫入（**沒有用 Figma 的 agent**）
+
+<div class="mt-2 h-[380px] overflow-y-auto" style="scrollbar-width: none;">
+  <img src="./assets/figma-spec-screenshot.png" class="w-full" alt="Figma Specs：Campus 價格方案 Spec" />
+</div>
+
+<div class="text-sm text-gray-400 mt-2 text-center">Figma Specs 實際畫面。經銷商聯絡資訊刻意不放。</div>
+
+<!--
 我實際建了一份：把 PRD 裡跟價格方案有關的內容寫進去，包括價格表、說明文字、CTA 文字和連結。我是用 Claude Code 透過 MCP 寫的，沒有用 Figma 內建的 agent，這點跟成本有關，第 5 段會講。
 
 PRD 沒寫的規則，例如平均價怎麼算、折扣徽章怎麼算，我在 Spec 裡標了「推算，待 PM 確認」，不假裝它是正式需求。
@@ -396,7 +430,6 @@ PRD 沒寫的規則，例如平均價怎麼算、折扣徽章怎麼算，我在 
 | **90 人價格** | <span class="text-red-500">✗ 沿用 60 人，留下 TODO</span> | ✓ 97,200 / 184,680 / 262,440 |
 | **CTA 連結** | <span class="text-red-500">✗ 站內「申請試用」頁（即將轉址）</span> | ✓ Google 表單，另開分頁 |
 | 預設 tab、徽章、平均價 | ✓ | ✓ |
-| 導覽列文字「售價資訊」 | 沒改 | 沒改 |
 
 </div>
 
@@ -477,7 +510,7 @@ export const CONSULTATION_FORM_URL =
 
 # Guidelines <span class="evidence evidence-concept">概念</span>
 
-<div class="grid grid-cols-2 gap-8 mt-2">
+<div class="grid grid-cols-2 gap-12 mt-8 text-lg">
 <div>
 
 **是什麼**
@@ -485,26 +518,12 @@ export const CONSULTATION_FORM_URL =
 - AI 使用這個 library 時自動讀取（open beta，Professional 以上）
 - 等於 Figma 版的 `DESIGN.md`
 
+</div>
+<div>
+
 **我做了什麼**
 - 讓 Claude 綜合 `DESIGN.md`、設計稿用的 library、codebase，**起草**一份價格方案的 guideline
 - 每條規則都標來源；**尚未套用到 Figma**
-
-</div>
-<div class="text-sm">
-
-**草稿節錄**
-
-```md
-- 價格數字：44 → 64，系統字體，字重 600
-  （Figma 原本是 Helvetica Bold，見衝突 #1）
-- 只能用 lv0–lv4〔DESIGN.md §6〕
-- 576–1199 沒有設計稿。開工前要請
-  設計師補稿，不要自己發明版面〔推論〕
-```
-
-**起草時發現**
-- 設計稿用的 4 個 library，**都沒有寫規則**
-- `DESIGN.md` 和設計稿有 **10 處**互相矛盾
 
 </div>
 </div>
@@ -516,7 +535,42 @@ export const CONSULTATION_FORM_URL =
 
 我沒辦法實際套用：Guidelines 要 Professional 以上的方案，而且要加在已發布的 library 上，我沒有那個 library 的編輯權限。所以這張標「概念」。
 
-但我讓 Claude 綜合 DESIGN.md、設計稿用到的 library 和 codebase，起草了一份價格方案的 guideline，每一條規則都標了來源。右邊是節錄。
+但我讓 Claude 綜合 DESIGN.md、設計稿用到的 library 和 codebase，起草了一份價格方案的 guideline，每一條規則都標了來源。
+-->
+
+---
+
+# Guidelines：草稿與發現 <span class="evidence evidence-concept">概念</span>
+
+<div class="grid grid-cols-2 gap-12 mt-8">
+<div>
+
+**草稿節錄**
+
+<div style="--slidev-code-font-size: 16px; --slidev-code-line-height: 1.7;">
+
+```md
+- 價格數字：44 → 64，系統字體，字重 600
+  （Figma 原本是 Helvetica Bold，見衝突 #1）
+- 只能用 lv0–lv4〔DESIGN.md §6〕
+- 576–1199 沒有設計稿。開工前要請
+  設計師補稿，不要自己發明版面〔推論〕
+```
+
+</div>
+
+</div>
+<div class="text-lg">
+
+**起草時發現**
+- 設計稿用的 4 個 library，**都沒有寫規則**
+- `DESIGN.md` 和設計稿有 **10 處**互相矛盾
+
+</div>
+</div>
+
+<!--
+左邊是草稿節錄。
 
 起草的過程反而發現兩件事。第一，這份設計稿用到的 4 個 library，元件和變數都沒有寫說明。第二，DESIGN.md 和設計稿有 10 處互相矛盾，例如 DESIGN.md 禁用 700 字重，設計稿卻用 Helvetica Bold。
 
@@ -571,7 +625,7 @@ export const CONSULTATION_FORM_URL =
 - subagent 讀設計稿 + Spec → 寫出程式碼
 - Claude Code 上傳程式碼 → Code layer
 
-<div class="mt-4 text-sm">產出見：Spec（第 13 頁）、spike 對照（第 14–15 頁）、Code layer 與擷取（第 20–22 頁）</div>
+<div class="mt-4 text-sm">產出見：Spec（第 13–14 頁）、spike 對照（第 15–16 頁）、Code layer 與擷取（第 22–25 頁）</div>
 
 <div class="mt-4 text-sm text-gray-400">
   官方這次新增 <code>html_to_figma</code>、<code>generate_image</code>，以及讀寫 Spec 的能力
@@ -594,9 +648,9 @@ export const CONSULTATION_FORM_URL =
 layout: section
 ---
 
-# 4 · Extension
+# 4 · 設計稿就是程式碼之後
 
-設計稿就是程式碼之後 · 5 min
+Extension · 5 min
 
 <!--
 接下來看「設計稿本身就是程式碼」之後會發生什麼事。
@@ -606,13 +660,16 @@ layout: section
 
 # Code layers <span class="evidence evidence-tested">實測</span>
 
-<div class="grid grid-cols-2 gap-8 mt-2">
-<div class="text-sm">
+<div class="grid grid-cols-2 gap-12 mt-8 text-lg">
+<div>
 
 **是什麼**
 - 畫布上一個**真的在跑的程式碼原型**（open beta）
 - 可以從選取的 frame 生成、從 GitHub 匯入，或上傳本機專案
 - 可以點、可以改，也可以拆回設計圖層
+
+</div>
+<div>
 
 **我怎麼做的**
 - 把 spike 2 的元件上傳成 Code layer（MCP 這條路）
@@ -621,64 +678,32 @@ layout: section
 - 「選取 frame 轉成 Code layer」這條路沒測，標<span class="evidence evidence-concept">概念</span>
 
 </div>
-<div>
-
-![修正後的 Code layer，切到 90 人 tab](./assets/codelayer-after-fix.png)
-
-</div>
 </div>
 
 <!--
 第 4 段的主角是 Code layers：畫布上一個真的在跑的程式碼原型，目前是 open beta。它可以從選取的 frame 生成、從 GitHub 匯入，或上傳本機的專案，做好之後可以在畫布上直接點、直接改，也可以拆回一般的設計圖層。
 
-我把 spike 2 那份 AI 寫的價格方案元件上傳成 Code layer，右邊就是它在 Figma 裡跑起來、切到 90 人 tab 的樣子。
+我把 spike 2 那份 AI 寫的價格方案元件上傳成 Code layer。
 
 但過程不是一鍵完成。原專案的 Button、GA 追蹤、theme 都不能直接帶過去，要換成替代品；Figma 還要求附上 4 個 lifecycle 腳本，它不會幫你產生。這就是 Code source 想解決的問題：如果 library 已經接上真正的程式碼，這些就不用自己處理。
 
 官方 demo 的流程是「選取 frame，叫 Figma agent 轉成 Code layer」，那條路我沒測，所以那部分標「概念」。
-
-這對設計師的意義是：設計稿裡可以直接放一個會動的元件，tab 切換、hover 狀態都不用再畫三張圖。上一段的案例裡，非預設狀態就是因為「要另外畫」才出錯的。
 -->
 
 ---
 
-# 本機正常 ≠ 預覽正常
+# Code layer 在 Figma 裡跑起來 <span class="evidence evidence-tested">實測</span>
 
-<div class="grid grid-cols-2 gap-6 mt-2">
-<div>
-
-![修正前](./assets/codelayer-before-fix.png)
-
-<div class="text-sm text-center text-gray-400">修正前：背景、置中、標題樣式都不見了</div>
-
-</div>
-<div>
-
-![修正後](./assets/codelayer-after-fix.png)
-
-<div class="text-sm text-center text-gray-400">修正後：只改了一行 Vite 設定</div>
-
-</div>
+<div class="mt-4 h-[380px] overflow-auto" style="scrollbar-width: none;">
+  <img src="./assets/codelayer-figma-screenshot.png" class="w-full" alt="Code layer 在 Figma 裡執行，預設 30 人 tab" />
 </div>
 
-<div class="mt-4 text-sm">
-
-- Figma 預覽跑的是 **production build**；Vite 把小的 SVG 內嵌成 data URI，裡面有單引號
-- 元件的 CSS 寫的是不加引號的 `url(...)`，整段樣式解析失敗
-- 本機 dev mode 用檔案路徑提供 SVG，所以本機看起來是對的
-
-</div>
+<div class="text-sm text-gray-400 mt-2 text-center">Code layer 在 Figma 裡的實際畫面</div>
 
 <!--
-上傳的過程踩到一個坑，值得分享。
+這是它在 Figma 裡跑起來的樣子：左邊是 Code layer 的 AI 對話面板，右邊是真的在跑的元件，可以直接點 tab 切換。
 
-第一次上傳後，左邊是 Figma 預覽的樣子：背景、置中、標題樣式全都不見了。但同一份程式碼在本機跑是正常的。
-
-原因是 Figma 的預覽跑的是 production build。Vite 在 production build 會把小於 4KB 的 SVG 內嵌成 data URI，裡面有單引號；元件的 CSS 寫的是不加引號的 url()，結果整段樣式解析失敗。本機 dev mode 是用檔案路徑提供 SVG，所以看不出來。
-
-修法是 Vite 設定加一行，不讓它內嵌。元件程式碼一行都沒改。
-
-這不是 AI 寫錯，原專案的 Next.js 也不會內嵌。重點是：Code layer 是另一個執行環境，本機看起來對，不代表在 Figma 裡也對。
+這對設計師的意義是：設計稿裡可以直接放一個會動的元件，tab 切換、hover 狀態都不用再畫三張圖。上一段的案例裡，非預設狀態就是因為「要另外畫」才出錯的。
 -->
 
 ---
@@ -753,9 +778,9 @@ MCP 還能反方向走：把跑起來的網頁擷取回 Figma，變成可以編�
 layout: section
 ---
 
-# 5 · Reality
+# 5 · 能用什麼、要花多少
 
-能用什麼、要花多少 · 3 min
+Reality · 3 min
 
 <!--
 講到這裡，大家應該會想問：這些現在能用嗎？要花多少錢？
@@ -841,9 +866,9 @@ Specs 手寫不扣 credits，用 Figma 的 agent 寫才扣。Guidelines 本身�
 layout: section
 ---
 
-# 6 · Takeaways
+# 6 · 明天就能做的事
 
-明天就能做的事 · 2 min
+Takeaways · 2 min
 
 <!--
 最後兩分鐘，講明天就能做的事。
