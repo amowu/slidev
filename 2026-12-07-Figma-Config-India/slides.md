@@ -789,6 +789,24 @@ MCP 還能反方向走：把跑起來的網頁擷取回 Figma，變成可以編�
 -->
 
 ---
+
+# Payload in Figma 長什麼樣子 <span class="evidence evidence-concept">概念</span>
+
+<div class="mt-2 h-[380px] overflow-auto" style="scrollbar-width: none;">
+  <img src="./assets/payload-figma-help-cms.png" class="w-full" alt="Figma 官方說明文件中的 Payload CMS 後台畫面" />
+</div>
+
+<div class="text-sm text-gray-400 mt-2 text-center">圖片來源：Figma Help Center〈Add a backend to a functional prototype or web app〉</div>
+
+<!--
+這張是 Figma 官方說明文件裡的截圖，不是我實測的畫面。
+
+左邊是用一段 prompt 請 AI 做一個眼鏡店的預約網站，後端用 Payload；右邊是 Payload 的 CMS 後台，已經有 Services、Appointment Requests 這些資料表，還用 Payload 的 MCP 塞好了範例資料。
+
+也就是說，原型不只是會動，還有真的資料庫和後台可以管理內容。
+-->
+
+---
 layout: section
 ---
 
