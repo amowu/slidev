@@ -540,6 +540,20 @@ export const CONSULTATION_FORM_URL =
 
 ---
 
+# Guidelines demo
+
+<div class="flex justify-center mt-4">
+  <Youtube id="MidLjQLejyE" width="720" height="405" />
+</div>
+
+<div class="text-sm text-gray-400 mt-2 text-center">影片：youtu.be/MidLjQLejyE</div>
+
+<!--
+先看一段 demo 影片，了解 Guidelines 實際長什麼樣子、AI 怎麼讀它。
+-->
+
+---
+
 # Guidelines：草稿與發現 <span class="evidence evidence-concept">概念</span>
 
 <div class="grid grid-cols-2 gap-12 mt-8">
@@ -625,7 +639,7 @@ export const CONSULTATION_FORM_URL =
 - subagent 讀設計稿 + Spec → 寫出程式碼
 - Claude Code 上傳程式碼 → Code layer
 
-<div class="mt-4 text-sm">產出見：Spec（第 13–14 頁）、spike 對照（第 15–16 頁）、Code layer 與擷取（第 22–25 頁）</div>
+<div class="mt-4 text-sm">產出見：Spec（第 13–14 頁）、spike 對照（第 15–16 頁）、Code layer 與擷取（第 23–25 頁）</div>
 
 <div class="mt-4 text-sm text-gray-400">
   官方這次新增 <code>html_to_figma</code>、<code>generate_image</code>，以及讀寫 Spec 的能力
