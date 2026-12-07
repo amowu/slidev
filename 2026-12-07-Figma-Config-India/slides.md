@@ -540,20 +540,6 @@ export const CONSULTATION_FORM_URL =
 
 ---
 
-# Guidelines demo
-
-<div class="flex justify-center mt-4">
-  <Youtube id="MidLjQLejyE" width="720" height="405" />
-</div>
-
-<div class="text-sm text-gray-400 mt-2 text-center">影片：youtu.be/MidLjQLejyE</div>
-
-<!--
-先看一段 demo 影片，了解 Guidelines 實際長什麼樣子、AI 怎麼讀它。
--->
-
----
-
 # Guidelines：草稿與發現 <span class="evidence evidence-concept">概念</span>
 
 <div class="grid grid-cols-2 gap-12 mt-8">
@@ -589,6 +575,20 @@ export const CONSULTATION_FORM_URL =
 起草的過程反而發現兩件事。第一，這份設計稿用到的 4 個 library，元件和變數都沒有寫說明。第二，DESIGN.md 和設計稿有 10 處互相矛盾，例如 DESIGN.md 禁用 700 字重，設計稿卻用 Helvetica Bold。
 
 這對設計師的意義是：Guidelines 不只是給 AI 讀的。寫下來的那一刻，設計系統和實際設計稿之間的落差就會浮現。另外，團隊其實已經有兩個標著「AI 實驗用、code-based」的 library，在元件說明裡寫了對應哪個程式檔，這就是自製版的 Guidelines，可以從那裡開始。
+-->
+
+---
+
+# Guidelines demo
+
+<div class="flex justify-center mt-4">
+  <Youtube id="MidLjQLejyE" width="720" height="405" />
+</div>
+
+<div class="text-sm text-gray-400 mt-2 text-center">影片：youtu.be/MidLjQLejyE</div>
+
+<!--
+先看一段 demo 影片，了解 Guidelines 實際長什麼樣子、AI 怎麼讀它。
 -->
 
 ---
@@ -805,6 +805,12 @@ MCP 還能反方向走：把跑起來的網頁擷取回 Figma，變成可以編�
 
 也就是說，原型不只是會動，還有真的資料庫和後台可以管理內容。
 -->
+
+---
+layout: section
+---
+
+# Demo
 
 ---
 layout: section
